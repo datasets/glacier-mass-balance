@@ -65,5 +65,9 @@
     }
   ],
   "collection": "climate-change",
-  "profile": "data-package"
+  "profile": "data-package",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2024-10-08"
+  }
 }

@@ -6,6 +6,8 @@ This is cumulative change in mass balance of a set of "reference" glaciers world
 [datahome]: http://www3.epa.gov/climatechange/science/indicators/snow-ice/glaciers.html
 [wgms]: http://wgms.ch/data_databaseversions/
 
+**No longer updated:** this is a frozen snapshot (data to 2023, captured 2024-10-08). The US EPA removed its Climate Change Indicators pages, which were the source, so the monthly refresh was stopped.
+
 ## Data
 
 ### Sources
