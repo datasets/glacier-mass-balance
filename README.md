@@ -1,7 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/glacier-mass-balance"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Average cumulative mass balance of "reference" Glaciers worldwide from 1945-2014 sourced from [US EPA][datahome] and the [World Glacier Monitoring Service (WGMS)][wgms].
-This is cumulative change in mass balance of a set of "reference" glaciers worldwide beginning in 1945. The values represents the average of all the glaciers that were measured. Negative values indicate a net loss of ice and snow compared with the base year of 1945. For consistency, measurements are in meters of water equivalent, which represent changes in the average thickness of a glacier.
+The world's reference glaciers have thinned by the equivalent of about 30 metres of water since 1956, and more than half of that loss came after 2000. Average cumulative change in thickness of a set of glaciers measured every year around the world, 1956 to 2023, from the [US EPA][datahome] and the [World Glacier Monitoring Service (WGMS)][wgms]; no longer updated. Values are in metres of water equivalent: the change in a glacier's average thickness, as if its lost ice were melted into water.
 
 [datahome]: http://www3.epa.gov/climatechange/science/indicators/snow-ice/glaciers.html
 [wgms]: http://wgms.ch/data_databaseversions/

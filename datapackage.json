@@ -1,5 +1,5 @@
 {
-  "description": "This is cumulative change in mass balance of a set of reference glaciers worldwide beginning in 1945. The values represents the average of all the glaciers that were measured. Negative values indicate a net loss of ice and snow compared with the base year of 1945. For consistency, measurements are in meters of water equivalent, which represent changes in the average thickness of a glacier.",
+  "description": "The world's reference glaciers have thinned by the equivalent of about 30 metres of water since 1956, and more than half of that loss came after 2000. Average cumulative change in thickness of a set of glaciers measured every year around the world, 1956 to 2023, from the US EPA and the World Glacier Monitoring Service; no longer updated.",
   "homepage": "http://www3.epa.gov/climatechange/science/indicators/snow-ice/glaciers.html",
   "licenses": [
     {
@@ -48,18 +48,82 @@
       "title": "Average cumulative mass balance of reference Glaciers worldwide"
     }
   ],
-  "title": "Average cumulative mass balance of reference Glaciers worldwide",
+  "title": "Glacier Ice Loss Worldwide",
   "views": [
     {
       "name": "graph",
-      "title": "Average mass of measured glacier",
+      "title": "Glaciers have thinned by the equivalent of 30 metres of water since 1956",
       "resourceName": "glaciers",
-      "specType": "simple",
+      "specType": "plot",
       "spec": {
-        "type": "line",
-        "group": "Year",
-        "series": [
-          "Mean cumulative mass balance"
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Cumulative change since 1956 (metres of water equivalent)",
+          "domain": [
+            -32,
+            0
+          ]
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "Year": 2000
+              }
+            ],
+            "x": "Year",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "Year": 2000,
+                "v": -12.9,
+                "label": "2000: −13 m"
+              }
+            ],
+            "x": "Year",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dx": -6,
+            "dy": 10
+          },
+          {
+            "type": "line",
+            "x": "Year",
+            "y": "Mean cumulative mass balance",
+            "stroke": "#111827",
+            "sort": "Year",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "Year": 2023,
+                "v": -29.7,
+                "label": "2023: −30 m"
+              }
+            ],
+            "x": "Year",
+            "y": "v",
+            "text": "label",
+            "textAnchor": "end",
+            "dx": -8,
+            "dy": 4
+          }
         ]
       }
     }
