@@ -1,57 +1,35 @@
-<a className="gh-badge" href="https://datahub.io/core/glacier-mass-balance"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
+The world's reference glaciers have thinned by the equivalent of about 32 metres of water since 1956, and 61% of that loss came after 2000. 2023 was the worst year since the series began in 1957. This dataset has the average annual and cumulative mass balance of the World Glacier Monitoring Service's 61 reference glaciers, glaciers around the world with long, continuous measurements, from 1956 to 2025, and each glacier's yearly balance.
 
-The world's reference glaciers have thinned by the equivalent of about 30 metres of water since 1956, and more than half of that loss came after 2000. Average cumulative change in thickness of a set of glaciers measured every year around the world, 1956 to 2023, from the [US EPA][datahome] and the [World Glacier Monitoring Service (WGMS)][wgms]; no longer updated. Values are in metres of water equivalent: the change in a glacier's average thickness, as if its lost ice were melted into water.
+## What stands out
 
-[datahome]: http://www3.epa.gov/climatechange/science/indicators/snow-ice/glaciers.html
-[wgms]: http://wgms.ch/data_databaseversions/
-
-**No longer updated:** this is a frozen snapshot (data to 2023, captured 2024-10-08). The US EPA removed its Climate Change Indicators pages, which were the source, so the monthly refresh was stopped.
+- **32 metres of water lost.** From 1956 to 2025 the reference glaciers lost on average the equivalent of a 31.6-metre layer of water over their whole area; 19.2 metres of it since 2000.
+- **The worst years are recent.** 2023 (-1.23 m), 2024 (-1.11 m), 2025 (-1.09 m), 2022 and 2019 are the five worst years since 1957, and seven of the ten worst came in 2016 or later. The glaciers have not gained mass in any year since 1987.
+- **Loss has quadrupled.** The average loss was 0.23 m a year in the 1970s, 0.49 m in the 1990s and 0.94 m in 2016-2025.
 
 ## Data
 
-### Sources
+- `data/glaciers.csv`: cumulative mass balance since 1956 and the number of glaciers measured each year, in the same three columns this dataset has always had.
+- `data/reference-glaciers-annual.csv`: each year's mean annual balance, the cumulative balance, and the number of glaciers and regions measured.
+- `data/reference-glacier-balances.csv`: the annual balance of each of the 61 reference glaciers, every year it was measured, with country and region.
 
-- Climate Change Indicators in the United States: https://www.epa.gov/climate-indicators/climate-change-indicators-glaciers
-- World Glacier Monitoring Service (WGMS): http://wgms.ch/downloads/wgms_2013_gmbb12.pdf
+Values are metres of water equivalent: the change in a glacier's average thickness, as if the ice gained or lost were water.
 
-### Related publications:
+## Caveats
 
-WGMS (2015): Global Glacier Change Bulletin No. 1 (2012-2013). Zemp, M., Gärtner-Roer, I., Nussbaumer, S.U., Hüsler, F., Machguth, H., Mölg, N., Paul, F., and Hoelzle, M. (eds.), ICSU(WDS)/IUGG(IACS)/UNEP/UNESCO/WMO, World Glacier Monitoring Service, Zurich, Switzerland, 230 pp. Based on database version: doi: 10.5904/wgms-fog-2015-11.
-WGMS (2013): Glacier Mass Balance Bulletin No. 12 (2010-2011). Zemp, M., Nussbaumer, S.U., Naegeli, K., Gärtner-Roer, I., Paul, F., Hoelzle, M. and Haeberli, W. (eds.), ICSU (WDS) / IUGG (IACS) / UNEP / UNESCO / WMO, World Glacier Monitoring Service, Zurich, Switzerland: 106 pp., publication based on database version:doi:10.5904/wgms-fog-2013-11.
+- **Averaged by region.** As in WGMS's Global Glacier Change Bulletin, each year's figure averages the reference glaciers within each region and then averages the regions, so the Alps and Scandinavia, with many glaciers, do not dominate. A simple average of all glaciers gives a loss about 2.6 metres larger by 2025.
+- **A changing sample.** The number of glaciers measured grows from 12 in 1957 to about 60 since 2000, and the regions covered from 4 to 10; early years rest on few glaciers.
+- **Reference glaciers only.** WGMS's page also lists former reference glaciers and shorter-record 'benchmark' glaciers; neither is included. Leviy Aktru (in the Altai) appears in both the current and former lists; it is counted as a current reference glacier, in the region WGMS gives it (Caucasus and Middle East).
+- **This replaces the US EPA series.** Until December 2026 this dataset carried the EPA's version of the same indicator (to 2023), now discontinued; it is archived in `archive/glaciers_fig-1.csv`. The new figures, computed from the current WGMS database, are close to it (-29.4 metres to 2023, against the EPA's -29.7) but not identical.
+- **Reference glaciers are a sample,** not all the world's glaciers; satellite-based estimates of total glacier mass loss are a different measure.
 
-WGMS (2012): Fluctuations of Glaciers 2005-2010 (Vol. X): Zemp, M., Frey, H., Gärtner-Roer, I., Nussbaumer, S.U., Hoelzle, M., Paul, F. & W. Haeberli (eds.), ICSU (WDS)/ IUGG (IACS)/ UNEP/ UNESCO/ WMO, World Glacier Monitoring Service, Zurich, Switzerland. Based on database version doi: 10.5904/wgms-fog-2012-11.
+## Source and licence
 
-WGMS (World Glacier Monitoring Service). 2015 update to data originally published in: WGMS. 2013. Glacier mass balance bulletin no. 12 (2010–2011). Zemp, M., S.U. Nussbaumer, K. Naegeli, I. Gärtner-Roer, F. Paul, M. Hoelzle, and W. Haeberli (eds.). ICSU (WDS)/IUGG (IACS)/UNEP/UNESCO/WMO. Zurich, Switzerland: World Glacier Monitoring Service. http://wgms.ch/downloads/wgms_2013_gmbb12.pdf. WGMS World Glacier Monitoring Service, Zurich, Switzerland
+WGMS (2026): [Fluctuations of Glaciers (FoG) Database](https://doi.org/10.5904/wgms-fog-2026-02-10), World Glacier Monitoring Service, Zurich, Switzerland, doi:10.5904/wgms-fog-2026-02-10, and WGMS's [list of reference glaciers](https://wgms.ch/products_ref_glaciers/), retrieved 19 December 2026. The mass balance table, the reference glaciers' records from the glacier table and the reference list are archived in `archive/` (the full release zip had SHA-256 `60e925b5ad7e319df6742790f02fa14b6012bea49a75b4c6a04b8f50ac30d612`).
 
-## License
+WGMS terms: "Open access under the requirement of correct citation." Cite as: WGMS (2026): Fluctuations of Glaciers (FoG) Database. World Glacier Monitoring Service (WGMS), Zurich, Switzerland. https://doi.org/10.5904/wgms-fog-2026-02-10. The additional work in this package is released under the Open Data Commons Public Domain Dedication and License.
 
-### Data
+Changes made here: the 61 reference glaciers matched to their FoG records, annual balances averaged by region and then across regions, and summed from 1956.
 
-EPA is Federal Government so public domain we would assume.
+## Upkeep
 
-WGMS make their data available as "Open access for scientific and educational purposes under requirement of correct citation":
-
-> WGMS (2015): Fluctuations of Glaciers Database. World Glacier Monitoring Service, Zurich, Switzerland. DOI:10.5904/wgms-fog-2015-11.
-
-### Additional work
-
-> All the additional work made to build this Data Package is made available under the Public Domain Dedication and License v1.0 whose full text can be found at: http://www.opendatacommons.org/licenses/pddl/1.0/
-
-## Citations
-
-> WGMS (World Glacier Monitoring Service). 2015 update to data originally published in: WGMS. 2013. Glacier mass balance bulletin no. 12 (2010–2011). Zemp, M., S.U. Nussbaumer, K. Naegeli, I. Gärtner-Roer, F. Paul, M. Hoelzle, and W. Haeberli (eds.). ICSU (WDS)/IUGG (IACS)/UNEP/UNESCO/WMO. Zurich, Switzerland: World Glacier Monitoring Service. http://wgms.ch/downloads/wgms_2013_gmbb12.pdf.
-
-## Useful info
-
-There does seem to be more recent data because there are graphs with more recent e.g. [graphs like this on Climate.gov](https://www.climate.gov/news-features/understanding-climate/2012-state-climate-glaciers), or [PDF data like this from World Glacier monitoring service](http://wgms.ch/products_fog/) and this [PDF from WGMS](http://wgms.ch/downloads/wgms_2012_fogX.pdf). 
-
-* Data from World Glacier Monitoring Service (WGMS): http://wgms.ch/data_databaseversions/
-Here is zip file with datasets: http://wgms.ch/downloads/DOI-WGMS-FoG-2015-11.zip
-Internationally collected, standardized dataset on changes in glaciers (length, area, volume, mass), based on in-situ and remotely sensed observations, as well as on reconstructions.
-* [GLIMS Glacier database](http://www.glims.org). From the site: "GLIMS (Global Land Ice Measurements from Space) is a project designed to monitor the world's glaciers primarily using data from optical satellite instruments, such as ASTER (Advanced Spaceborne Thermal Emission and reflection Radiometer)." Data can be found at http://glims.colorado.edu/glacierdata/ which links to http://www.glims.org/download/. Data is large tgz files - probably containing geodata on individual glacier outlines. Stats on data contents at http://glims.colorado.edu/glacierdata/db_summary_stats.php - these show coverage from 1870 to 2011 and thousands of glaciers worldwide.
-  * Relationship to WGMS World Glacier Inventory: "The GLIMS database is designed to be a logical extension of the World Glacier Inventory (WGI) of the World Glacier Monitoring Service (WGMS) and stores the full complement of the WGMS-defined glacier characteristics." [source](https://nsidc.org/glims/)
-* The US EPA also have this [Graph: Average cumulative mass balance of "reference" Glaciers worldwide from 1945-2014](http://www3.epa.gov/climatechange/science/indicators/snow-ice/glaciers.html). You can get the CSV Data for the graph here: http://www3.epa.gov/climatechange/images/indicator_downloads/glaciers_fig-1.csv. According to the footnote for the graph the original source is:
-
-   > WGMS (World Glacier Monitoring Service). 2015 update to data originally published in: WGMS. 2013. Glacier mass balance bulletin no. 12 (2010–2011). Zemp, M., S.U. Nussbaumer, K. Naegeli, I. Gärtner-Roer, F. Paul, M. Hoelzle, and W. Haeberli (eds.). ICSU (WDS)/IUGG (IACS)/UNEP/UNESCO/WMO. Zurich, Switzerland: World Glacier Monitoring Service. http://wgms.ch/downloads/wgms_2013_gmbb12.pdf.
-* **NOAA** Glacier Mass Balance and Regime Measurements and Analysis, 1945-2003, Version 1
-[Data can be found here](http://nsidc.org/data/g10002) but I'm not sure if this link will lead you directly, it requires registration, but here is the link for datasets: ftp://sidads.colorado.edu/pub/DATASETS/NOAA/G10002/Supplement2005/
+Frozen snapshot of the FoG release of 10 February 2026 (data to 2025). WGMS publishes a new release each year at a new address; `scripts/fetch.sh <release zip URL>` refreshes the archive and `python3 scripts/build.py` rebuilds `data/`.

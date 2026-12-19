@@ -1,59 +1,169 @@
 {
-  "description": "The world's reference glaciers have thinned by the equivalent of about 30 metres of water since 1956, and more than half of that loss came after 2000. Average cumulative change in thickness of a set of glaciers measured every year around the world, 1956 to 2023, from the US EPA and the World Glacier Monitoring Service; no longer updated.",
-  "homepage": "http://www3.epa.gov/climatechange/science/indicators/snow-ice/glaciers.html",
+  "name": "glacier-mass-balance",
+  "title": "Glacier Ice Loss Worldwide",
+  "description": "The world's reference glaciers have thinned by the equivalent of about 32 metres of water since 1956, 61% of it since 2000, and 2023 was the worst year since the series began in 1957. Average annual and cumulative mass balance of the World Glacier Monitoring Service's 61 reference glaciers, 1956 to 2025, with each glacier's yearly balance, from the WGMS Fluctuations of Glaciers database.",
+  "status": "enriched",
+  "version": "2026.12.0",
+  "keywords": [
+    "glacier mass balance",
+    "glacier ice loss worldwide",
+    "reference glaciers WGMS",
+    "glaciers melting data",
+    "cumulative glacier thinning",
+    "metres water equivalent",
+    "glacier mass balance by year",
+    "worst year glacier melt 2023",
+    "World Glacier Monitoring Service",
+    "Fluctuations of Glaciers database",
+    "glacier retreat",
+    "climate change glaciers"
+  ],
   "licenses": [
     {
-      "name": "ODC-PDDL-1.0",
-      "path": "http://opendatacommons.org/licenses/pddl/",
-      "title": "Open Data Commons Public Domain Dedication and License v1.0"
-    }
-  ],
-  "name": "glacier-mass-balance",
-  "resources": [
-    {
-      "format": "csv",
-      "mediatype": "text/csv",
-      "name": "glaciers",
-      "path": "data/glaciers.csv",
-      "schema": {
-        "fields": [
-          {
-            "description": "Year of measurement",
-            "name": "Year",
-            "type": "year"
-          },
-          {
-            "description": "Average mass of measured glacier",
-            "name": "Mean cumulative mass balance",
-            "type": "number"
-          },
-          {
-            "description": "Number of glaciers observed",
-            "name": "Number of observations",
-            "type": "number"
-          }
-        ],
-        "missingValues": [
-          ""
-        ]
-      },
-      "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "name": "WGMS-open-access-citation",
+      "title": "WGMS Fluctuations of Glaciers database: \"Open access under the requirement of correct citation\"; this package's additional work under ODC-PDDL",
+      "path": "https://doi.org/10.5904/wgms-fog-2026-02-10"
     }
   ],
   "sources": [
     {
-      "name": "Average cumulative mass balance of reference Glaciers worldwide",
-      "path": "http://www3.epa.gov/climatechange/images/indicator_downloads/glaciers_fig-1.csv",
-      "title": "Average cumulative mass balance of reference Glaciers worldwide"
+      "title": "WGMS (2026): Fluctuations of Glaciers (FoG) Database. World Glacier Monitoring Service, Zurich, Switzerland. doi:10.5904/wgms-fog-2026-02-10",
+      "path": "https://doi.org/10.5904/wgms-fog-2026-02-10"
+    },
+    {
+      "title": "WGMS, 'reference glaciers' for mass balance (list of reference glaciers and regions)",
+      "path": "https://wgms.ch/products_ref_glaciers/"
+    },
+    {
+      "title": "Earlier source (to 2023): US EPA Climate Change Indicators, Glaciers, figure 1 (archived as archive/glaciers_fig-1.csv)",
+      "path": "http://www3.epa.gov/climatechange/images/indicator_downloads/glaciers_fig-1.csv"
     }
   ],
-  "title": "Glacier Ice Loss Worldwide",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "path": "data/glaciers.csv",
+      "name": "glaciers",
+      "title": "Cumulative mass balance of reference glaciers since 1956 (same columns as before)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "description": "Year (the end of the glacier's mass balance year)."
+          },
+          {
+            "name": "Mean cumulative mass balance",
+            "type": "number",
+            "description": "Cumulative mass balance since 1956, metres of water equivalent: the mean annual balance of the reference glaciers (averaged within regions, then across regions), summed from 1957."
+          },
+          {
+            "name": "Number of observations",
+            "type": "integer",
+            "description": "Reference glaciers with an annual balance that year (blank in 1956, the base year)."
+          }
+        ],
+        "primaryKey": [
+          "Year"
+        ]
+      }
+    },
+    {
+      "path": "data/reference-glaciers-annual.csv",
+      "name": "reference-glaciers-annual",
+      "title": "Mean annual and cumulative mass balance of reference glaciers, 1956 to 2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year."
+          },
+          {
+            "name": "mean_annual_balance_m_we",
+            "type": "number",
+            "description": "Mean annual mass balance of the reference glaciers, metres of water equivalent: each region's glaciers averaged, then the regional averages averaged (blank in the base year 1956)."
+          },
+          {
+            "name": "cumulative_balance_m_we",
+            "type": "number",
+            "description": "Cumulative balance since 1956, metres of water equivalent."
+          },
+          {
+            "name": "glaciers",
+            "type": "integer",
+            "description": "Reference glaciers measured that year."
+          },
+          {
+            "name": "regions",
+            "type": "integer",
+            "description": "Regions with at least one reference glacier measured that year."
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/reference-glacier-balances.csv",
+      "name": "reference-glacier-balances",
+      "title": "Annual mass balance of each reference glacier",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "glacier_id",
+            "type": "integer",
+            "description": "WGMS FoG glacier id."
+          },
+          {
+            "name": "glacier",
+            "type": "string",
+            "description": "Glacier name as WGMS lists it among the reference glaciers (WGMS's number in brackets removed, e.g. Columbia (2057))."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166 alpha-2 country code."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "WGMS region of the reference glacier."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Mass balance year."
+          },
+          {
+            "name": "annual_balance_m_we",
+            "type": "number",
+            "description": "Glacier-wide annual mass balance, metres of water equivalent (negative means the glacier lost mass)."
+          }
+        ],
+        "primaryKey": [
+          "glacier_id",
+          "year"
+        ]
+      }
+    }
+  ],
   "views": [
     {
       "name": "graph",
-      "title": "Glaciers have thinned by the equivalent of 30 metres of water since 1956",
-      "resourceName": "glaciers",
+      "title": "The world's reference glaciers have thinned by the equivalent of 32 metres of water since 1956",
+      "description": "Cumulative mass balance of the WGMS reference glaciers since 1956, metres of water equivalent. 61% of the loss came after 2000; 2023 was the worst single year since 1957 (-1.23 m).",
+      "resourceName": "reference-glaciers-annual",
       "specType": "plot",
       "spec": {
         "height": 380,
@@ -66,72 +176,19 @@
           "grid": true,
           "label": "Cumulative change since 1956 (metres of water equivalent)",
           "domain": [
-            -32,
-            0
+            -33,
+            1
           ]
         },
         "marks": [
           {
-            "type": "ruleX",
-            "staticData": [
-              {
-                "Year": 2000
-              }
-            ],
-            "x": "Year",
-            "stroke": "#8b929d",
-            "strokeDasharray": "4,4",
-            "tip": false
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "Year": 2000,
-                "v": -12.9,
-                "label": "2000: −13 m"
-              }
-            ],
-            "x": "Year",
-            "y": "v",
-            "text": "label",
-            "fontSize": 11,
-            "textAnchor": "end",
-            "dx": -6,
-            "dy": 10
-          },
-          {
             "type": "line",
-            "x": "Year",
-            "y": "Mean cumulative mass balance",
-            "stroke": "#111827",
-            "sort": "Year",
-            "tip": true
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "Year": 2023,
-                "v": -29.7,
-                "label": "2023: −30 m"
-              }
-            ],
-            "x": "Year",
-            "y": "v",
-            "text": "label",
-            "textAnchor": "end",
-            "dx": -8,
-            "dy": 4
+            "x": "year",
+            "y": "cumulative_balance_m_we",
+            "stroke": "#111827"
           }
         ]
       }
     }
-  ],
-  "collection": "climate-change",
-  "profile": "data-package",
-  "upkeep": {
-    "mode": "frozen",
-    "snapshot": "2024-10-08"
-  }
+  ]
 }

@@ -1,0 +1,490 @@
+country,short_name,names,id,latitude,longitude,gtng_region
+AQ,ALBERICH,Alberich Glacier,1062,-77.580002,161.619995,20_antarctic_mainland
+AQ,ANVERS I ICE CAP,Anvers Island Ice Cap,3954,-64.75,-63.75,19_subantarctic_antarctic_islands
+AQ,BAHIA DEL DIABLO,Glaciar Bahía del Diablo,2665,-63.82,-57.43,19_subantarctic_antarctic_islands
+AQ,BELLINGSHAUSEN,Bellingshausen Dome,6833,-62.165001,-58.884998,19_subantarctic_antarctic_islands
+AQ,COMMONWEALTH,Commonwealth Glacier,878,-77.550003,163.080002,20_antarctic_mainland
+AQ,DAVIES DOME,Davies Dome,10404,-63.883331,-58.049999,19_subantarctic_antarctic_islands
+AQ,FLAGSTAFF,Flagstaff Glacier,3974,-62.080002,-58.41,19_subantarctic_antarctic_islands
+AQ,G1,Glacier G1,3925,-63,-60.599998,19_subantarctic_antarctic_islands
+AQ,GALINDEZ ICE CAP,Galindez Island Ice Cap,3975,-65.25,-64.279999,19_subantarctic_antarctic_islands
+AQ,HEIMDALL,Heimdall Glacier,890,-77.573012,161.839727,20_antarctic_mainland
+AQ,HOWARD,Howard Glacier,3973,-77.760002,163.509995,20_antarctic_mainland
+AQ,HURD,Hurd Glacier,3367,-62.687801,-60.401501,19_subantarctic_antarctic_islands
+AQ,JEREMY SYKES,Jeremy Skyes Glacier,1063,-77.599998,161.550003,20_antarctic_mainland
+AQ,JOHNSONS,Johnsons Glacier,3366,-62.668999,-60.353901,19_subantarctic_antarctic_islands
+AQ,MESERVE MPII,Meserve Glacier,892,-77.550003,162.369995,20_antarctic_mainland
+AQ,SPARTAN,Spartan Glacier,3943,-71.050003,-68.330002,19_subantarctic_antarctic_islands
+AQ,STRANDLINE,Strandline Glacier,3970,-74.699997,164.029999,20_antarctic_mainland
+AQ,TARN FLAT,Tarn Flat Glacier,3971,-75,165,19_subantarctic_antarctic_islands
+AQ,WHISKY GLACIER (IJR-45),Whisky Glacier,10403,-63.933331,-57.950001,19_subantarctic_antarctic_islands
+AQ,ZNOSKO,Znosko Glacier,216926,-62.099563,-58.483139,19_subantarctic_antarctic_islands
+AR,AGUA NEGRA,Glaciar Agua Negra,4532,-30.1649,-69.809402,17_southern_andes
+AR,ALERCE,Glaciar Alerce,1346,-41.169998,-71.82,17_southern_andes
+AR,AZUFRE,Glaciar Azufre,2851,-35.290001,-70.550003,17_southern_andes
+AR,BROWN SUPERIOR,Glaciar Brown Superior,3903,-29.983,-69.641998,17_southern_andes
+AR,CONCONTA NORTE,Glaciar Conconta Norte,3902,-29.976,-69.644997,17_southern_andes
+AR,DE LOS TRES,Glaciar de Los Tres,1675,-49.273667,-73.00335,17_southern_andes
+AR,LOS AMARILLOS,Glaciar Los Amarillos,3904,-29.296301,-69.995399,17_southern_andes
+AR,MARTIAL,Glaciar Martial | Martial Glacier,917,-54.779999,-68.419998,17_southern_andes
+AR,MARTIAL ESTE,Glaciar Martial Este,2000,-54.781156,-68.403561,17_southern_andes
+AR,PILOTO ESTE,Piloto Glacier (east),3589,-32.588699,-70.142097,17_southern_andes
+AT,FILLECK K.,Filleckkess | Fürleggkees,476,47.139999,12.597,11_central_europe
+AT,GOLDBERG K.,Goldbergkees,1305,47.04,12.97,11_central_europe
+AT,HALLSTAETTER G.,Hallstätter Gletscher,535,47.48,13.62,11_central_europe
+AT,HINTEREIS F.,Hintereisferner,491,46.799999,10.77,11_central_europe
+AT,HOCHJOCH F.,Hochjochferner | Hochjoch Ferner | Ghiaccaio Giogo Alto,492,46.779999,10.82,11_central_europe
+AT,HOCHKOENIG,Übergossene Alm | Hochköniggletscher,3993,47.424198,13.0581,11_central_europe
+AT,JAMTAL F.,Jamtalferner,480,46.858051,10.15564,11_central_europe
+AT,KESSELWAND F.,Kesselwandferner,507,46.838299,10.7933,11_central_europe
+AT,KLEINFLEISS K.,Kleinfleißkees,547,47.053,12.9472,11_central_europe
+AT,KLOSTERTALER N,Klostertaler Gletscher,486,46.869999,10.07,11_central_europe
+AT,LANGTALER F.,Langtaler Ferner,510,46.788799,11.0193,11_central_europe
+AT,OCHSENTALER G.,Ochsentaler Gletscher,483,46.849998,10.1,11_central_europe
+AT,OE. WURTEN K.,Wurtenkees,545,47.0388,13.0054,11_central_europe
+AT,PASTERZE,Pasterze,566,47.099998,12.7,11_central_europe
+AT,SEEKARLES F.,Seekarlesferner,10459,46.977001,10.815,11_central_europe
+AT,STUBACHER SONNBLICK K.,Stubacher Sonnblickkees,573,47.13,12.6,11_central_europe
+AT,STUBACHER WEISSSEE K.,Weißseekess,4533,47.123001,12.615,11_central_europe
+AT,VENEDIGER K.,Venedigerkees,10460,47.125,12.34,11_central_europe
+AT,VERMUNT G.,Vermuntgletscher,482,46.849998,10.13,11_central_europe
+AT,VERNAGT F.,Vernagtferner,489,46.88,10.82,11_central_europe
+AT,ZETTALUNITZ/MULLWITZ K.,Zettalunitzkees | Mullwitzkees,578,47.080002,12.38,11_central_europe
+BO,CHACALTAYA,Chacaltaya Glacier | Glaciar Chacaltaya,1505,-16.35054,-68.127251,16_low_latitudes
+BO,CHARQUINI SUR,Glaciar Charquini Sur,2667,-16.302999,-68.107002,16_low_latitudes
+BO,ZONGO,Glaciar Zongo,26615,-16.274,-68.143898,16_low_latitudes
+CA,ABRAHAM,Abraham Glacier,48,58.937801,-63.550598,04_arctic_canada_south
+CA,ALEXANDER,Alexander Glacier,32,57.099998,-130.820007,01_alaska
+CA,ANDREI,Andrei Glacier,34,56.93,-130.970001,01_alaska
+CA,ATHABASCA,Athabasca Glacier,7,52.1707,-117.2783,02_western_canada_usa
+CA,BABY,Baby Glacier,1,79.441582,-90.957779,03_arctic_canada_north
+CA,BARNES ICE CAP NORTH OF 70N,Barnes Ice Cap (north of 70°N),3999,70.199997,-73.599998,04_arctic_canada_south
+CA,BARNES ICE CAP SOUTH DOME N SLOPE,Barnes Ice Cap (south dome north slope),38,69.779999,-72.419998,04_arctic_canada_south
+CA,BARNES ICE CAP SOUTH DOME S SLOPE,Barnes Ice Cap (south dome south slope),3998,69.730003,-72.419998,04_arctic_canada_south
+CA,BENCH,Bench Glacier,66,51.4455,-124.911,02_western_canada_usa
+CA,BERENDON,Beredon Glacier,3936,56.25,-130.080002,01_alaska
+CA,BOAS,Boas Glacier,3911,67.5688,-65.257,04_arctic_canada_south
+CA,BOLOGNA,Bologna Glacier,93528,62.1117,-127.9991,02_western_canada_usa
+CA,BRIDGE,Bridge Glacier,47,50.82,-123.57,02_western_canada_usa
+CA,CASTLE CREEK,Castle Creek Glacier,23598,53.029999,-120.467003,02_western_canada_usa
+CA,CATHEDRAL,Cathedral Glacier,4570,59.3363,-134.102997,01_alaska
+CA,CONRAD,Conrad Glacier,10498,50.810001,-116.940002,02_western_canada_usa
+CA,DECADE,Decade Glacier,3909,69.6303,-69.8037,04_arctic_canada_south
+CA,DEVON ICE CAP NW,Devon Ice Cap (northwest),39,75.419998,-83.25,03_arctic_canada_north
+CA,HELM,Helm Glacier,45,49.9576,-122.9873,02_western_canada_usa
+CA,HIDDEN,Hidden Glacier,49,58.9296,-63.564499,04_arctic_canada_south
+CA,ILLECILLEWAET,Illecillewaet Glacier,1400,51.23,-117.419998,02_western_canada_usa
+CA,JOHN EVANS,John Evans Glacier,3952,79.669998,-74,03_arctic_canada_north
+CA,KOKANEE,Kokanee Glacier,23,49.75,-117.139999,02_western_canada_usa
+CA,LAIKA,Laika Glacier,1412,75.897531,-79.113836,03_arctic_canada_north
+CA,LAIKA GL + ICE,Laika Ice Cap,1413,75.8872,-79.1438,03_arctic_canada_north
+CA,MEIGHEN ICE CAP,Meighen Ice Cap,16,79.949997,-99.129997,03_arctic_canada_north
+CA,MELVILLE SOUTH ICE CAP,Melville Island South Ice Cap | South Melville Ice Cap | Melville South Ice Cap,3690,75.400002,-115,03_arctic_canada_north
+CA,MINARET,Minaret Glacier,50,58.886501,-63.685001,04_arctic_canada_south
+CA,MURRAY ICE CAP,Murray Ice Cap,3967,81.349998,-69.25,03_arctic_canada_north
+CA,NIRUKITTUQ,Nirukittuq Glacier,3934,79.5339,-83.259,03_arctic_canada_north
+CA,NORDIC,Nordic Glacier,10497,51.4292,-117.71,02_western_canada_usa
+CA,PER ARDUA,Per Ardua Glacier,3910,81.5286,-76.4263,03_arctic_canada_north
+CA,PEYTO,Peyto Glacier,57,51.6599,-116.5638,02_western_canada_usa
+CA,PLACE,Place Glacier,41,50.425,-122.601,02_western_canada_usa
+CA,QUVIAGIVAA,Quviagivaa Glacier,3933,79.5555,-83.2186,03_arctic_canada_north
+CA,RAM RIVER,Ram River Glacier,1394,51.839171,-116.19281,02_western_canada_usa
+CA,SASKATCHEWAN,Saskatchewan Glacier,8,52.14,-117.19,02_western_canada_usa
+CA,SENTINEL,Sentinel Glacier,44,49.886002,-122.980003,02_western_canada_usa
+CA,SIMMONS ICE CAP,Simmons Ice Cap,3966,81.3135,-68.8537,03_arctic_canada_north
+CA,ST PATRICK BAY NE ICE CAP,St. Patrick Bay Ice Cap (northeast),3908,81.9561,-64.1739,03_arctic_canada_north
+CA,ST PATRICK BAY SW ICE CAP,St. Patrick Bay Ice Cap (southwest),3951,81.9377,-64.3927,03_arctic_canada_north
+CA,SUPERGUKSOAK,Superguksoak Glacier,51,58.950001,-63.779999,04_arctic_canada_south
+CA,SYKORA,Sykora Glacier,59,50.869999,-123.580002,02_western_canada_usa
+CA,TATS,Tats Glacier,72,59.68,-137.770004,01_alaska
+CA,TIEDEMANN,Tiedemann Glacier,24,51.330002,-125.050003,02_western_canada_usa
+CA,WARD H. I. RISE,Ward Hunt Ice Rise,53,83.120003,-74.169998,03_arctic_canada_north
+CA,WARD H. I. SH.,Ward Hunt Ice Shelf,52,83.080002,-73.800003,03_arctic_canada_north
+CA,WHITE,White Glacier,0,79.5146,-90.877,03_arctic_canada_north
+CA,WOOLSEY,Woolsey Glacier,1402,51.114101,-118.060997,02_western_canada_usa
+CA,YURI,Yuri Glacier,30,56.974998,-130.684006,01_alaska
+CA,ZAVISHA,Zavisha Glacier | Salal Glacier,46,50.791801,-123.414001,02_western_canada_usa
+CA,ZILLMER,Zillmer Glacier,10496,52.66,-119.57,02_western_canada_usa
+CH,ADLER,Adlergletscher,3801,46.009998,7.87,11_central_europe
+CH,ALBIGNA,Vadrec da l'Albigna,1674,46.3022,9.6441,11_central_europe
+CH,ALLALIN,Allalingletscher,394,46.049999,7.93,11_central_europe
+CH,ALPHUBEL-S,Alphubelgletscher (north),5466,46.056999,7.86762,11_central_europe
+CH,BASODINO,Ghiacciaio del Basòdino,463,46.419998,8.48,11_central_europe
+CH,CHESSJEN-NW,Chessjengletscher (northwest),216955,46.066309,7.91681,11_central_europe
+CH,CLARIDENFIRN,Claridenfirn,2660,46.846401,8.9006,11_central_europe
+CH,CORBASSIERE,Glacier de Corbassière,366,45.98,7.3,11_central_europe
+CH,CORVATSCH-S (PART OF E23/18),Vadret dal Corvatsch (south),4535,46.415352,9.8216,11_central_europe
+CH,FINDELEN,Findelgletscher | Findelengletscher,389,46,7.87,11_central_europe
+CH,FORNO,Vadrec del Forno,396,46.299999,9.7,11_central_europe
+CH,GIETRO,Glacier du Giétro,367,46,7.38,11_central_europe
+CH,GRIES,Griesgletscher,359,46.444599,8.3398,11_central_europe
+CH,GROSSER ALETSCH,Grosser Aletschgletscher,360,46.5,8.03,11_central_europe
+CH,HOHLAUB,Hohlaubgletscher,3332,46.058998,7.9178,11_central_europe
+CH,HOHSAAS,Hohsaasgletscher | Holöübgletscher (south) | Hohlaubgletscher (south),216954,46.1386,8.002246,11_central_europe
+CH,HOHWAENG,Hohwänggletscher,5495,46.0271,7.64139,11_central_europe
+CH,KESSJEN-E,Chessjengletscher (east) | Kessjengletscher (east),393,46.065102,7.9284,11_central_europe
+CH,LIMMERN,Limmerngletscher,421,46.813301,8.9774,11_central_europe
+CH,MURTEL VADRET DAL,Vadret dal Murtèl,4339,46.407902,9.82405,11_central_europe
+CH,OBERAAR,Oberaargletscher,451,46.53,8.198,11_central_europe
+CH,ORNY GLACIER D' (NO. 108),Glacier d'Orny,5675,45.996899,7.05143,11_central_europe
+CH,OTEMMA,Glacier d'Otemma,370,45.950001,7.45,11_central_europe
+CH,"PERS, VADRET",Vadret Pers,10472,46.400002,9.96,11_central_europe
+CH,PIZOL,Pizolgletscher,417,46.960526,9.390181,11_central_europe
+CH,"PLAINE MORTE, GLACIER DE LA",Glacier de la Plaine Morte,4630,46.379799,7.51662,11_central_europe
+CH,PLAN NEVE,Plan Névé,5698,46.1674,6.94017,11_central_europe
+CH,PLATTALVA,Griessfirn | Plattalva,420,46.833,8.9887,11_central_europe
+CH,PLATTAS GLATSCHER DA-E,Glatscher da Medel (east) | Glatscher de Medel (east) | Glatscher da Plattas,4723,46.626701,8.9142,11_central_europe
+CH,RHONE,Rhonegletscher,473,46.619999,8.4,11_central_europe
+CH,SANKT ANNA,Sankt Annafirn | St. Annafirn,432,46.596752,8.601318,11_central_europe
+CH,SCHWARZBACH,Schwarzwasserfirn | Schwarzbachgletscher,4340,46.596901,8.61188,11_central_europe
+CH,SCHWARZBERG,Schwarzberggletscher,395,46.02,7.93,11_central_europe
+CH,SEX ROUGE,Glacier du Sex Rouge,454,46.3283,7.2152,11_central_europe
+CH,SILVRETTA,Silvrettagletscher,408,46.849998,10.08,11_central_europe
+CH,SURETTA,Surettagletscher,411,46.52,9.38,11_central_europe
+CH,TORTIN GLACIER DE (MONT FORT),Glacier de Tortin,372,46.084499,7.3075,11_central_europe
+CH,TSANFLEURON,Glacier de Tsanfleuron,371,46.32,7.23,11_central_europe
+CL,AMARILLO,Glaciar Amarillo,3905,-29.302999,-70.000999,17_southern_andes
+CL,ECHAURREN NORTE,Glaciar Echaurren Norte,1344,-33.576536,-70.131835,17_southern_andes
+CL,ESPERANZA,Esperanza Glacieret,3982,-29.33,-70.037003,17_southern_andes
+CL,GUANACO,Guanaco Glacier,3983,-29.348043,-70.015732,17_southern_andes
+CL,MOCHO CHOSHUENCO SE,Glaciar Sur-Oriental del Volcán Mocho | Glaciar Mocho-Choshuenco (southeast),3972,-39.945,-72.015,17_southern_andes
+CL,TORO 1,Toro 1 Glacieret,3980,-29.332001,-70.018997,17_southern_andes
+CL,TORO 2,Toro 2 Glacieret,3981,-29.33,-70.024002,17_southern_andes
+CN,24K,24K Glacier,3989,29.757,95.730003,15_south_asia_east
+CN,CHONGCE ICE CAP,Chongce Ice Cap | 崇测冰帽,3956,35.240002,81.120003,13_central_asia
+CN,GURENHEKOU,Gurenhekou Glacier,3978,30.193,90.447,13_central_asia
+CN,HAILUOGOU,海螺沟冰川 | Hailuogou Glacier,849,29.58,101.93,15_south_asia_east
+CN,KANGWURE,Kangwure Glacier,3694,28.465032,85.8105,15_south_asia_east
+CN,KOXKAR,Koxkar Glacier,3995,41.77,80.110001,13_central_asia
+CN,LAOHUGOU,Laohugou Glacier No. 12 | 透明梦柯冰川 | 老虎沟12号冰川,855,39.43,96.550003,13_central_asia
+CN,MEIKUANG,Meikuang Glacier,3955,35.668999,94.183998,13_central_asia
+CN,MUZTAG ATA (GLACIER NO. 15),Muztag Ata Glacier,3992,38.237801,75.063301,13_central_asia
+CN,NAIMONA NYI,Naimona’nyi Glacier,3991,30.450001,81.333,15_south_asia_east
+CN,NINGCHAN GLACIER NO.1,Ningchan No. 1 Glacier,10407,37.516998,101.837997,13_central_asia
+CN,PARLUNG NO. 390,Parlung No. 390 Glacier,6846,29.35,97.016701,15_south_asia_east
+CN,PARLUNG NO. 94,帕隆94号冰川 | Parlung Glacier No. 94 | Parlung No. 94 Glacier,3987,29.3861,96.9756,15_south_asia_east
+CN,PARLUNG ZANGBO: NO. 04,Parlung Zangbo No. 4 Glacier,3984,29.226,96.919998,15_south_asia_east
+CN,PARLUNG ZANGBO: NO. 10,Parlung Zangbo No. 10 Glacier,3985,29.283001,96.900002,15_south_asia_east
+CN,PARLUNG ZANGBO: NO. 12,Parlung Zangbo No. 12 Glacier,3986,29.303,96.902,15_south_asia_east
+CN,QIYI,Qiyi Glacier | 七一冰川 | July 1 Glacier,856,39.240002,97.755997,13_central_asia
+CN,SHUIGUANHE NO.4,水管河4号冰川 | Shuiguanhe Glacier No. 4,857,37.543999,101.751999,13_central_asia
+CN,URUMQI GLACIER NO. 1,天山1号冰川 | Tianshan Glacier No.1 | 天山乌鲁木齐河源1号冰川 | 天山乌鲁木齐河源一号冰川 | 乌鲁木齐河1号冰川 | 乌鲁木齐河一号冰川 | 天山烏魯木齊河源1號冰川 | 乌鲁木齐1号冰川 | 天山1號冰川 | 烏源一號冰川 | 天山一號冰川 | 乌鲁木齐一号冰川 | Urumqi Glacier No. 1 | Urumqi River Glacier No. 1 | 天山一号冰川,853,43.1176,86.8105,13_central_asia
+CN,URUMQI GLACIER NO. 1 E-BRANCH,Urumqi Glacier No. 1 (east),1511,43.111,86.811,13_central_asia
+CN,URUMQI GLACIER NO. 1 W-BRANCH,Urumqi Glacier No. 1 (west),1512,43.118,86.804,13_central_asia
+CN,XIAO DONGKZMADI,Xiao Dongkzmadi Glacier,1510,33.074618,92.083893,13_central_asia
+CN,YANGLONGHE NO.5,羊龙河五号冰川 | 羊龙河5号冰川 | Yanglonghe Glacier No. 5,837,39.23,98.57,13_central_asia
+CN,ZHADANG,Zhadang Glacier,3977,30.472,90.639,13_central_asia
+CN,ZHONGXI,Zhongxi Glacier,3990,30.867001,91.449997,13_central_asia
+CO,CONEJERAS,Glaciar Conejeras,2721,4.815,-75.373,16_low_latitudes
+CO,EL HONGO,Glaciar El Hongo,2718,4.8179,-75.3657,16_low_latitudes
+CO,RITACUBA BLANCO,Glaciar Ritacuba Blanco,2763,6.494981,-72.31025,16_low_latitudes
+EC,ANTIZANA15ALPHA,Glaciar Antisana 15α | Glaciar Antisana 15 Alpha,1624,-0.47,-78.150002,16_low_latitudes
+ES,MALADETA,Glaciar de la Maladeta,942,42.648998,0.6393,11_central_europe
+FR,ARGENTIERE,Glacier d'Argentière,354,45.953499,6.9846,11_central_europe
+FR,BIONNASSAY,Glacier de Bionnassay,1313,45.846802,6.8128,11_central_europe
+FR,BLANC,Glacier Blanc,351,44.943901,6.387,11_central_europe
+FR,GEBROULAZ,Glacier de Gébroulaz,352,45.297901,6.6288,11_central_europe
+FR,MARINET,Glacier de Marinet,3960,44.549999,6.862,11_central_europe
+FR,MER DE GLACE,Mer de Glace,353,45.880001,6.93,11_central_europe
+FR,OSSOUE,Glacier d'Ossoue,2867,42.771198,-0.14344,11_central_europe
+FR,SAINT SORLIN,Glacier de Saint-Sorlin,356,45.1604,6.1602,11_central_europe
+FR,SARENNE,Glacier de Sarennes | Glacier de Sarenne,357,45.115616,6.12853,11_central_europe
+FR,TRE LA TETE,Glacier de Tré-la-Tête,1314,45.794102,6.7894,11_central_europe
+GL,AMITSULOQ ICE CAP,Amitsulôq Ice Cap | Amitsulooq Ice Cap,232,66.139999,-50.32,05_greenland_periphery
+GL,CHRISTIAN ERICHSEN ICE CAP,Christian Erichsen Iskappe,3942,82,-32.75,05_greenland_periphery
+GL,FREYA,Freya Glacier | Fröya Gletsjer | Freya Gletsjer | Frejagletsjer,3350,74.38,-20.82,05_greenland_periphery
+GL,GLACIER 33,Glacier 1CG14033,4245,64.014,-50.653,05_greenland_periphery
+GL,HARE,Hans Tausen Iskappe (northeast) | Hare Glacier,3965,82.82,-36.43,05_greenland_periphery
+GL,MITTIVAKKAT,Mittivakkat Gletsjer,1629,65.6957,-37.8032,05_greenland_periphery
+GL,NARSSAQ BRAE,Narssaq Bræ | Narsaq Bræ,233,60.993599,-45.905998,05_greenland_periphery
+GL,NORDBOGLETSCHER,Kuukuluup Sermia | Nordbo Glacier | Nordbogletsjer | Nordbogletscher,234,61.419998,-45.380001,05_greenland_periphery
+GL,P-MOUNTAIN,P-Mountain Glacier,4244,76.403999,-68.675003,05_greenland_periphery
+GL,QAANAAQ ICE CAP,Qaanaq Ice Cap,4575,77.516098,-69.109497,05_greenland_periphery
+GL,QAPIARFIUP SER.,Qapiarfiup Sermia,238,65.580002,-52.209999,05_greenland_periphery
+GL,QASSINNGUIT SERMIAT,Qassinnguit Sermiat,4566,64.162,-51.3598,05_greenland_periphery
+GL,STORSTROEMMEN,Storstrømmen,1628,77.083298,-22.5,05_greenland_periphery
+GL,VALHALTINDE,Valhaltinde Glacier | Valhaltindegletscher,240,61.438,-45.318001,05_greenland_periphery
+IN,BARA SHIGRI,Bara Shigri Glacier | बड़ा शिगरी ग्लेशियर,2920,32.16,77.699997,14_south_asia_west
+IN,BATAL,Batal Glacier,7182,32.339607,77.567848,14_south_asia_west
+IN,CHANGMEKHANGPU,Changme Khangpu Glacier,1045,27.9599,88.684402,15_south_asia_east
+IN,CHHOTA SHIGRI,छोटा शिगरी ग्लेशियर | ഛോട്ടാ ഷിഗ്രി ഹിമാനി | Chhota Shigri Glacier,2921,32.234901,77.515701,14_south_asia_west
+IN,CHORABARI,Chorabari Glacier,18692,30.793392,79.041397,15_south_asia_east
+IN,DOKRIANI,Dokriani Glacier | Dokriani Bamak,3454,30.855,78.818001,15_south_asia_east
+IN,DUNAGIRI,Dunagiri Glacier | Dunagiri Bank Glacier | Doonagiri Glacier,1047,30.5578,79.894096,15_south_asia_east
+IN,DURUNG DRUNG,द्रांग द्रुंग हिमानी | Durung Drung Glacier | दुरुंग द्रुंग हिमानी | Drang Drung Glacier,3656,33.744223,76.288431,14_south_asia_west
+IN,GARA,Gara Glacier,3928,31.461053,78.419108,14_south_asia_west
+IN,GEPANG GATH,Gepang Gath Glacier,7114,32.496395,77.241356,14_south_asia_west
+IN,GOR GARANG,Gor Garang Glacier,3929,31.425348,78.389801,14_south_asia_west
+IN,HAMTAH,Hamtah Glacier,3044,32.234798,77.373802,14_south_asia_west
+IN,HOKSAR,Hoksar Glacier,121010,34.1791,75.3008,14_south_asia_west
+IN,KHARDUNG,Khardung Glacier,115766,34.287544,77.588246,14_south_asia_west
+IN,KOLAHOI,Kolahoi Glacier,3931,34.162034,75.341608,14_south_asia_west
+IN,KUNZAM,Kunzam Glacier,9799,32.365952,77.64402,14_south_asia_west
+IN,NARADU,Naradu Glacier,17220,31.2847,78.393143,14_south_asia_west
+IN,NEH NAR,Nehnar Glacier,3930,34.146086,75.524831,14_south_asia_west
+IN,PATSIO,Patsio Glacier,7217,32.758914,77.327972,14_south_asia_west
+IN,PENSILUNGPA (GLACIER NO. 10),Glacier No. 10 | Pensilungpa Glacier,3655,33.82,76.287003,14_south_asia_west
+IN,PHUCHE,Phuche Glacier,115761,34.281375,77.557274,14_south_asia_west
+IN,RULUNG,Rulung Glacier,10416,33.110001,78.440002,14_south_asia_west
+IN,SAMUDRA TAPU,Samundar Tapu Glacier | Samudra Tapu Glacier,3635,32.487598,77.414597,14_south_asia_west
+IN,SHAUNE GARANG,Shaune Garang Glacier,1048,31.292299,78.349403,14_south_asia_west
+IN,SHISHRAM,Shishram Glacier,3932,34.200001,75.43,14_south_asia_west
+IN,SIACHEN,Siachen Glacier,3666,35.470001,77.040001,14_south_asia_west
+IN,STOK,Stok Glacier,10499,33.9785,77.452103,14_south_asia_west
+IN,SUTRI DHAKA,Sutri Dhaka Glacier | ढाका ग्लेशियर (south) | South Dakka Glacier,10476,32.349998,77.519997,14_south_asia_west
+IN,TIPRA BANK,Tipra Glacier | Tipra Bamak Glacier,1049,30.712,79.680298,15_south_asia_east
+IS,BAEGISARJOKULL,Bægisárjökull,3059,65.589996,-18.370001,06_iceland
+IS,BREIDAMJOKULL E. B.,Breiðamerkurjökull (east),3062,64.220001,-16.33,06_iceland
+IS,BRUARJOKULL,Brúarjökull,3067,64.669998,-16.17,06_iceland
+IS,DYNGJUJOKULL,Dyngjujökull,3068,64.669998,-17,06_iceland
+IS,EYJABAKKAJOKULL,Eyjabakkajökull,3069,64.650002,-15.58,06_iceland
+IS,HOFFELLSJOKULL,Hoffellsjökull,3953,64.480003,-15.57,06_iceland
+IS,HOFSJOEKULL E,Þjórsárjökull | Hofsjökull (east),3088,64.800003,-18.58,06_iceland
+IS,HOFSJOEKULL N,Hofsjökull (north),3089,64.919998,-18.83,06_iceland
+IS,HOFSJOEKULL SW,Hofsjökull (southwest),3090,64.720001,-19.049999,06_iceland
+IS,HOFSJOKULL ICE CAP,Hofsjökull,6830,64.809998,-18.82,06_iceland
+IS,KOLDUKVISLARJ.,Köldukvíslarjökull,3096,64.580002,-17.83,06_iceland
+IS,LANGJOKULL ICE CAP,Langjökull,3660,64.669998,-20.1,06_iceland
+IS,SIDUJOKULL,Síðujökull,3969,64.150002,-17.799999,06_iceland
+IS,SIDUJOKULL E M 177,Síðujökull,3112,64.110001,-17.74,06_iceland
+IS,THRANDARJOKULL,Þrándarjökull,3125,64.699921,-14.91099,06_iceland
+IS,TUNGNAARJOKULL,Tungnaárjökull | Tungnárjökull,3126,64.32,-18.07,06_iceland
+IS,VATNAJOKULL,Vatnajökull,3754,64.413002,-16.811001,06_iceland
+IT,CALDERONE,Ghiacciaio del Calderone,1107,42.470543,13.566714,11_central_europe
+IT,CAMPO SETT.,Ghiacciaio di Campo Settentrionale | Ghiacciaio di Campo Nord,1106,46.428897,10.114783,11_central_europe
+IT,CARESER,Vedretta del Careser | Ghiacciaio del Careser,635,46.451199,10.7085,11_central_europe
+IT,CARESER CENTRALE,Ghiacciaio del Careser Centrale | Vedretta del Careser (central),3659,46.448169,10.69938,11_central_europe
+IT,CARESER OCCIDENTALE,Vedretta del Careser (west) | Ghiacciaio del Careser Occidentale,3346,46.449923,10.688714,11_central_europe
+IT,CARESER ORIENTALE,Ghiacciaio del Careser Orientale | Vedretta del Careser (east),3345,46.451431,10.719597,11_central_europe
+IT,CIARDONEY,Ghiacciaio Ciardoney,1264,45.518101,7.3898,11_central_europe
+IT,FONTANA BIANCA / WEISSBRUNNF.,Weißbrunnferner | Vedretta Fontana Bianca,1507,46.483799,10.771,11_central_europe
+IT,GRAND ETRET,Glacier du Grand Etret,1238,45.476,7.2188,11_central_europe
+IT,LA MARE (SOUTHERN BRANCH),Vedretta de la Mare (south) | Ghiacciaio de La Mare (south),636,46.43,10.63,11_central_europe
+IT,LUNGA (VEDRETTA) / LANGENF.,Vedretta Lunga | Langenferner,661,46.465353,10.606457,11_central_europe
+IT,LUPO,Vedretta del Lupo,1138,46.075802,9.99,11_central_europe
+IT,MALAVALLE (VEDR. DI) / UEBELTALF.,Ghiacciaio di Malevalle | Übeltalferner,672,46.948,11.185,11_central_europe
+IT,MANDRONE,Ghiacciaio del Mandrone | Ghiacciaio dell'Adamello | Vedretta del Mandrone,664,46.1729,10.5526,11_central_europe
+IT,MARMOLADA CENTR.,Ghiacciaio della Marmolada (central),676,46.437401,11.8667,11_central_europe
+IT,PENDENTE (VEDR.) / HANGENDERF.,Hangenderferner | Vedretta Pendente | Hangender Ferner,675,46.9656,11.2247,11_central_europe
+IT,RIES OCC. (VEDR. DI) / RIESERF. WESTL.,Westlicher Rieserferner | Vedretta di Ries Occidentale | Vedretta Occidentale di Ries,645,46.9031,12.0961,11_central_europe
+IT,RUTOR,Ghiacciaio del Rutor,612,45.64,7.01,11_central_europe
+IT,SFORZELLINA,Ghiacciaio della Sforzellina,667,46.348,10.5127,11_central_europe
+IT,SURETTA MERIDIONALE,Ghiacciaio di Suretta Sud | Ghiacciaio di Suretta Meridionale | Ghiacciaio Meridionale di Suretta,2488,46.506034,9.363804,11_central_europe
+IT,TIMORION,Ghiacciaio del Timorion,1282,45.557899,7.2818,11_central_europe
+KG,ABRAMOV,Abramov Glacier | Ледник Абрамова,732,39.62,71.56,13_central_asia
+KG,BATYSH SOOK/SYEK ZAPADNIY,Syek Zapadniy Glacier | Batysh Sook Glacier,781,41.79,77.75,13_central_asia
+KG,BORDU,Bordu Glacier,829,41.814999,78.169998,13_central_asia
+KG,DAVIDOV,Davydov Glacier | Davidov Glacier | Ледник Давыдов,804,41.830002,78.199997,13_central_asia
+KG,GLACIER NO. 354 (AKSHIYRAK),Glacier No. 354 (Akshiyrak Range),3889,41.799,78.150597,13_central_asia
+KG,GLACIER NO. 599 (KJUNGEI ALA-TOO),Glacier No. 599 (Küngöy Ala-Too Range),10402,42.792511,76.86676,13_central_asia
+KG,GOLUBIN,Golubin Glacier,753,42.459999,74.495003,13_central_asia
+KG,GREGORIEV,Ледник Григорьеа | Gregoriev Glacier,3779,41.959999,77.919998,13_central_asia
+KG,KAINDY (AKSHIYRAK),Koyandy Glacier | Ледник Коёнду | Kaindy Glacier | Коёнду мөңгүсү,9416,41.798901,78.296097,13_central_asia
+KG,KARA-BATKAK,Glacier No. 356 | Кара-Баткак мөңгүсү | Ледник Кара-Баткак | Kara-Batkak Glacier,813,42.139999,78.269997,13_central_asia
+KG,NO.131,Glacier No. 131,782,41.883202,77.683996,13_central_asia
+KG,SARY-TOR,Glacier No. 356 | Sary Tor Glacier,805,41.830002,78.174004,13_central_asia
+KG,SOUTHERN INYLCHEK,Түштүк Эңилчек мөңгүсү | South Engilchek Glacier | South Inylchek Glacier | Ледник Южный Иныльчек,10414,42.150002,80,13_central_asia
+KG,TURGEN-AKSUU,Ледник Тургень-Аксу | Ледник № 443 | Turgen-Aksu Glacier,13057,42.31,78.85,13_central_asia
+KZ,BOLSHOY BERELSKIY,Ледник Большой Берельский | Үлкен Берел мұздығы | Big Berel Glacier | Bolshoi Berelsky Glacier,1080,49.787872,86.625198,10_north_asia
+KZ,IGLI TUYUKSU,Igli Tuyksu Glacier | Ледник Иглы Туюк-Су,816,43.052502,77.098602,13_central_asia
+KZ,KORZHENEVSKIY,Ледник Корженевского | Корженевский мұздығы | Korzhenevsky Glacier,1105,43.080002,77.360001,13_central_asia
+KZ,MALYY BERELSKIY,Кіші Берел мұздығы | Small Berel Glacier | Malyy Berelskiy Glacier | ледник Малый Берельский,830,49.790714,86.687773,10_north_asia
+KZ,MANSHUK MAMETOVA,Manshuk Mametova Glacier | Ледник Маншук Маметовой,811,43.075699,77.108299,13_central_asia
+KZ,MAYAKOVSKIY,Mayakovsky Glacier | Маяковский мұздық | Ледник Маяковского,808,43.068035,77.107383,13_central_asia
+KZ,MOLODEZHNIY,Molodezhniy Glacier | Ледник Молодежный,812,43.056,77.061897,13_central_asia
+KZ,MURAVLEV,Muravlev Glacier,796,45.095402,80.238899,13_central_asia
+KZ,NORTHERN TEU,Ледник Туристско-Экскурсионного Управления Северный | Солтүстік туристік және экскурсиялық басқармасының мұздық | Northern TEU Glacier,3926,43.105183,77.23899,13_central_asia
+KZ,ORDZHONIKIDZE,Ordzhonikidze Glacier | Батыс Орджоникидзе мұздығы | Ледник Западный Орджоникидзе | Ледник Орджоникидзе,809,43.062099,77.103104,13_central_asia
+KZ,PARTIZAN,Ледник Партизан | Partisan Glacier,807,43.053927,77.111108,13_central_asia
+KZ,SHOKALSKIY (TIEN SHAN),Ледник Шокальского | Shokalskij Glacier | Шокальский мұздық,815,43.091489,77.274424,13_central_asia
+KZ,SHUMSKIY,Ледник Шумского | Shumskiy Glacier | Shumsky Glacier,797,45.080002,80.230003,13_central_asia
+KZ,SOUTHERN TEU,Оңтүстік туристік және экскурсиялық басқармасының мұздық | Ледник Туристско-Экскурсионного Управления Южный | Southern TEU Glacier,3927,43.095533,77.246613,13_central_asia
+KZ,TS.TUYUKSUYSKIY,Тұйықсу мұздығы | Ts. Tuyuksuyskiy Glacier | Ледник Туюксу | Tuyuksu Glacier,817,43.05,77.08,13_central_asia
+KZ,VISYACHIY-1-2,Ледник Висячий | Visyachiy Glacier,806,43.071075,77.051405,13_central_asia
+KZ,ZOYA KOSMODEMYANSKAYA,Космодемьянская мұздық | Ледник Зои Космодемьянской | Ледник Космодемьянской | Zoya Kosmodemyanskaya Glacier,810,43.050701,77.071198,13_central_asia
+NO,AALFOTBREEN,Ålfotbreen,317,61.75,5.65,08_scandinavia
+NO,AUSTDALSBREEN,Austdalsbreen,321,61.814999,7.352,08_scandinavia
+NO,AUSTRE MEMURUBREEN,Austre Memurubrean,1317,61.549999,8.5,08_scandinavia
+NO,AUSTRE OKSTINDBREEN,Austre Okstindbreen,324,66.018997,14.294,08_scandinavia
+NO,BLAABREAN,Blåbrean,3964,61.5527,8.574353,08_scandinavia
+NO,BLAABREEN,Blåbreen,10423,60.085701,6.437988,08_scandinavia
+NO,BLAAISEN,Blåisen,1328,68.338997,17.851999,08_scandinavia
+NO,BLOMSTERSKARDSBREEN,Blomstølskardsbreen | Blomsterskardsbreen,1321,59.978645,6.32873,08_scandinavia
+NO,BLOMSTOELSKARDSBREEN,Blomstølskardsbreen | Blomstølskardbreen,3339,59.969092,6.361815,08_scandinavia
+NO,BONDHUSBREA,Bondhusbreen | Bondhusbrea,318,60.029999,6.33,08_scandinavia
+NO,BREIDABLIKKBREA,Breidablikkbrea,2671,60.0709,6.365,08_scandinavia
+NO,CAINHAVARRE,Cainhavarre,1330,68.106003,17.997,08_scandinavia
+NO,CHARLES RABOT BREEN,Charles Rabot-breen,3488,66.014999,14.356,08_scandinavia
+NO,ENGABREEN,Engabreen | Engenbreen,298,66.650002,13.85,08_scandinavia
+NO,GLOMBREEN,Glombreen,3804,66.849998,13.94,08_scandinavia
+NO,GRAAFJELLSBREA,Gråfjellsbreen | Gråfjellsbrea | Gråbreen,1320,60.083,6.399,08_scandinavia
+NO,GRAASUBREEN,Gråsubreen | Gråsubrean,299,61.657001,8.6,08_scandinavia
+NO,HANSEBREEN,Hansebreen,322,61.75,5.68,08_scandinavia
+NO,HARBARDSBREEN ID 2514,Harbardsbreen,26308,61.681412,7.668273,08_scandinavia
+NO,HELLSTUGUBREEN,Hellstugubrean | Hellstugubreen,300,61.560001,8.44,08_scandinavia
+NO,HOEGTUVBREEN,Høgtuvbreen,286,66.454002,13.638,08_scandinavia
+NO,JUVFONNE,Juvfonne Glacier,3661,61.676998,8.351,08_scandinavia
+NO,KJOELBREEN,Kjølbreen,3806,66.660004,14.06,08_scandinavia
+NO,LANGFJORDJOEKELEN,Langfjordjøkelen,323,70.127998,21.735001,08_scandinavia
+NO,MIDTDALSBREEN,Midtdalsbreen,2295,60.57,7.47,08_scandinavia
+NO,MIDTRE FOLGEFONNA,Midtre Folgefonna,1319,60.150002,6.48,08_scandinavia
+NO,MOESEVASSBREA,Møsevassbreen,10473,59.989498,6.269224,08_scandinavia
+NO,NIGARDSBREEN,Nigardsbreen,290,61.720001,7.13,08_scandinavia
+NO,OMNSBREEN,Omnsbreen,3805,60.632,7.483,08_scandinavia
+NO,REMBESDALSKAAKA,Rembesdalskåka,2296,60.539001,7.368,08_scandinavia
+NO,RUKLEBREEN,Ruklebreen,10422,60.066956,6.426511,08_scandinavia
+NO,RUNDVASSBREEN,Rundvassbreen,2670,67.299004,16.056999,08_scandinavia
+NO,SALAJEKNA,Sállajiegŋa | Salajekna | Sulitjelmaisen,341,67.139,16.345,08_scandinavia
+NO,SPOERTEGGBREEN ID 2525,,319,61.615,7.477,08_scandinavia
+NO,STORBREEN,Storbrean | Storbreen,302,61.57,8.13,08_scandinavia
+NO,STORE SUPPHELLEBREEN,Store Supphellebreen | Flatbreen | Supphellebreen,287,61.52,6.8,08_scandinavia
+NO,STORGLOMBREEN,Storglombreen,297,66.669998,14,08_scandinavia
+NO,STORSTEINSFJELLBREEN,Storsteinsfjellbreen,1329,68.220001,17.92,08_scandinavia
+NO,SVARTFJELLJOEKELEN,Svartfjelljøkelen,3807,70.237999,21.952,08_scandinavia
+NO,SVARTISHEIBREEN,Svartisheibreen,320,66.554001,13.762,08_scandinavia
+NO,SVELGJABREEN,Svelgjabreen,3343,59.945,6.283,08_scandinavia
+NO,TRETTEN-NULL-TOBREEN,Tretten-null-to-breen,312,66.720001,14.02,08_scandinavia
+NO,TROLLBERGDALSBREEN,Trollbergdalsbreen,316,66.716003,14.441,08_scandinavia
+NO,TUNSBERGDALSBREEN,Tunsbergdalsbreen,1316,61.599998,7.05,08_scandinavia
+NO,TVERRAABREEN,Tverråbrean | Tverråbreen,2305,61.600399,8.3039,08_scandinavia
+NO,VESLEDALSBREEN,Vesledalsbreen,1331,61.846001,7.262,08_scandinavia
+NO,VESTRE MEMURUBREAN,Vestre Memurubrean,1318,61.529999,8.45,08_scandinavia
+NO,VETLEFJORDBREEN,Vetlefjordbreen,26304,61.416096,6.542072,08_scandinavia
+NP,AX010,Glacier AX010,906,27.715785,86.55632,15_south_asia_east
+NP,MERA,मेरा हिमनदी | Mera Glacier,3996,27.713005,86.880918,15_south_asia_east
+NP,POKALDE,Pokalde Glacier,3997,27.92656,86.83137,15_south_asia_east
+NP,RIKHA SAMBA,Rikha Samba Glacier,1516,28.82,83.49,15_south_asia_east
+NP,WEST CHANGRI NUP,West Changri Nup Glacier,10401,27.98108,86.77073,15_south_asia_east
+NP,YALA,याला हिमनदी | Yala Glacier | याला ग्लेशियर,912,28.2365,85.6179,15_south_asia_east
+NZ,BREWSTER,Brewster Glacier,1597,-44.07078,169.435174,18_new_zealand
+NZ,IVORY,Ivory Glacier,900,-43.124199,170.914993,18_new_zealand
+NZ,JACKSON,Jackson Glacier,1552,-43.888699,169.791,18_new_zealand
+NZ,ROLLESTON,Rolleston Glacier,1538,-42.888754,171.526768,18_new_zealand
+NZ,TASMAN / HAUPAPA,Tasman Glacier | Haupapa,1074,-43.52,170.320007,18_new_zealand
+RU,BEZENGI,Bezengi Glacier | Ледник Безенги | Уллу Чиран | Ulluchiran Glacier,703,43.044788,43.065331,12_caucasus_middle_east
+RU,DJANKUAT,Djankuat Glacier | Ледник Джанкуат,726,43.194401,42.7612,12_caucasus_middle_east
+RU,GARABASHI,Ледник Гарабаши | Garabashi Glacier,761,43.308197,42.469013,12_caucasus_middle_east
+RU,GRECHISHKIN,Grechishkina Glacier | Ледник Гречишкина,832,58.040401,160.7621,10_north_asia
+RU,IGAN,IGAN Glacier | Ледник ИГАН,730,67.579803,66.002403,10_north_asia
+RU,KAYARTA,Ледник КаяртЫ | Ледник Каярта | Kayarta Glacier,10495,43.289001,42.933998,12_caucasus_middle_east
+RU,KELBASHI,Ледник Кельбаши | Kelbashi Glacier,3917,43.07,43.05,12_caucasus_middle_east
+RU,KHAKEL,Ледник Хакель | Khakel Glacier,700,43.222539,41.843582,12_caucasus_middle_east
+RU,KOIAVGAN,Ледник Койавган | Koyavgan Glacier,3957,43.212863,42.764462,12_caucasus_middle_east
+RU,KORYTO,Ледник Корыто | Koryto Glacier,791,54.8307,161.802399,10_north_asia
+RU,KOZELSKIY,Ледник Козельский | Kozelsky Glacier,790,53.233431,158.864877,10_north_asia
+RU,KROPOTKIN,Kropotkina Glacier | Ледник Кропоткина,789,54.325199,160.007904,10_north_asia
+RU,LEVIY AKTRU,Leviy Aktru Glacier | Ледник Левый Актру | Ледник Левый Большой Актру,794,50.0816,87.692101,10_north_asia
+RU,MALIY AKTRU,Maliy Aktru Glacier | Ледник Малый Актру,795,50.049461,87.749077,10_north_asia
+RU,MARUKHSKIY,Ледник Марух | Ледник Марухский | Marukhskiy Glacier | Marukh Glacier,727,43.363499,41.417198,12_caucasus_middle_east
+RU,MIKELCHIRAN,Ледник Микельчиран | Mikelchiran Glacier,755,43.375,42.482,12_caucasus_middle_east
+RU,MUTNOVSKIY NE,Mutnovsky Glacier (northeast) | Ледник Мутновский (northeast),788,52.46,158.22,10_north_asia
+RU,MUTNOVSKIY SW,Mutnovsky Glacier (southwest) | Ледник Мутновский (southwest),787,52.46,158.22,10_north_asia
+RU,NO.31,Glacier No. 31,3534,62.5881,140.867294,10_north_asia
+RU,OBRUCHEV,Obrucheva Glacier | Obruchev Glacier | Ледник Обручева,729,67.636803,65.780602,10_north_asia
+RU,PERVENETS,Pervenets Glacier | Ледник Первенец,3968,66.501643,-179.281348,10_north_asia
+RU,PRAVIY AKTRU,Pravy Aktru Glacier | Ледник Правый Актру,831,50.055599,87.712303,10_north_asia
+RU,SEDOV,Kirov Glacier | Ледник Кирова,3938,80.18,52.900002,09_russian_arctic
+RU,SHOKALSKIY (NOVAYA ZEMLYA),Shokalsky Glacier | Ледник Шокальского,4323,76.042368,62.678895,09_russian_arctic
+RU,SOFIYSKIY,Sofiyskiy Glacier | Ледник Софийский,3785,49.779999,87.769997,10_north_asia
+RU,STAGER,Ледник Контейнер | Ледник Стажер | Stazher Glacier,3961,50.089452,87.717525,10_north_asia
+RU,TSEYA,Tseya Glacier | Ледник Цейский,704,42.7542,43.809799,12_caucasus_middle_east
+RU,VAVILOV ICE CAP (NO. 104),Glacier No. 104 | Купол Вавилова | Vavilov Ice Cap,707,79.370003,95.650002,09_russian_arctic
+RU,VIATAU,Ледник Виатау | Via-Tau Glacier,3959,43.20626,42.771469,12_caucasus_middle_east
+RU,VISYACHIY,Ледник Висячий | Visyachiy Glacier,3958,43.200909,42.773159,12_caucasus_middle_east
+RU,VODOPADNIY (NO.125),Vodopadniy Glacier,780,50.0485,87.78078,10_north_asia
+RU,YUNOM,Yunom Glacier | Ледник Юном,725,43.216301,42.871799,12_caucasus_middle_east
+SE,BJOERLINGS GLACIAER,Björlings glaciär,3963,67.889999,18.540001,08_scandinavia
+SE,KARSOJIETNA,Kårsojietna | Kårsaglaciären | Kårsajökeln | Gorsajökeln | Gorsajiekŋa,330,68.358002,18.3207,08_scandinavia
+SE,KASKASATJ SE,Sydöstra Kaskasatjåkkaglaciären,329,67.938004,18.603001,08_scandinavia
+SE,MARMAGLACIAEREN,Mårmaglaciären | Moarhmmáglaciären,1461,68.08,18.68,08_scandinavia
+SE,MIKKAJEKNA,Mikkajekna | Mikkaglaciären | Mihkájiegŋa,338,67.415001,17.693001,08_scandinavia
+SE,PARTEJEKNA,Luleavaggeglaciären | Bårddejiegŋa | Pårteglaciären,327,67.169998,17.67,08_scandinavia
+SE,RABOTS GLACIAER,Rabots glaciär,334,67.91,18.5,08_scandinavia
+SE,RIUKOJIETNA,Rivgojiehkki | Riukojietna,342,68.084,18.054,08_scandinavia
+SE,STORGLACIAEREN,Storglaciären,332,67.903,18.564,08_scandinavia
+SE,TARFALAGLACIAEREN,Tarfalaglaciären,326,67.934898,18.6446,08_scandinavia
+SJ,14 JULY,Fjortende Julibreen | Ледник Четырнадцатого июля,3948,79.129997,12.22,07_svalbard_jan_mayen
+SJ,ALDEGONDABREEN,Aldegondabreen,3470,77.973445,14.079051,07_svalbard_jan_mayen
+SJ,AUSTRE BROEGGERBREEN,Austre Brøggerbreen,292,78.890364,11.867832,07_svalbard_jan_mayen
+SJ,AUSTRE LOVENBREEN,Austre Lovénbreen,3812,78.871201,12.1542,07_svalbard_jan_mayen
+SJ,BERTILBREEN,Bertilbreen | Ледник Бертиля,3755,78.698196,16.257999,07_svalbard_jan_mayen
+SJ,BOGERBREEN,Ледник Богер | Bogerbreen,3914,78.128098,15.6267,07_svalbard_jan_mayen
+SJ,DAUDBREEN,Daudbreen | Ледник Дауд,24099,78.085999,18.808901,07_svalbard_jan_mayen
+SJ,ELISEBREEN,Elisebreen,3337,78.647863,12.234595,07_svalbard_jan_mayen
+SJ,FINSTERWALDERBREEN,Finsterwalderbreen,3486,77.483002,15.25,07_svalbard_jan_mayen
+SJ,FRIDTJOVBREEN,Fridtjovbreen,3494,77.833,14.433,07_svalbard_jan_mayen
+SJ,GROENFJORD E,Austre Grønfjordbreen,24784,77.9038,14.3529,07_svalbard_jan_mayen
+SJ,GROENFJORD W,Vestre Grønfjordbreen,3946,77.911201,14.2318,07_svalbard_jan_mayen
+SJ,HANSBREEN,Hansbreen,306,77.077003,15.63,07_svalbard_jan_mayen
+SJ,IRENEBREEN,Irenebreen,2669,78.6651,12.1249,07_svalbard_jan_mayen
+SJ,KONGSVEGEN,Kongsvegen,1456,78.8,12.98,07_svalbard_jan_mayen
+SJ,KRONEBREEN,Kronebreen,3504,78.8987,13.1805,07_svalbard_jan_mayen
+SJ,LONGYEARBREEN,Ледник Лонгиер | Longyearbreen,24582,78.172798,15.4657,07_svalbard_jan_mayen
+SJ,MIDTRE LOVENBREEN,Midtre Lovénbreen,291,78.881,12.048,07_svalbard_jan_mayen
+SJ,NORDENSKIOELDBREEN,Nordenskiöldbreen,3479,78.699997,17.183001,07_svalbard_jan_mayen
+SJ,SVENBREEN,Svenbreen,8380,78.726501,16.278299,07_svalbard_jan_mayen
+SJ,VOERINGBREEN,Ледник Веринг | Vøringbreen,3912,78.040901,13.9535,07_svalbard_jan_mayen
+SJ,WALDEMARBREEN,Waldemarbreen,2307,78.677399,12.0692,07_svalbard_jan_mayen
+SJ,WERENSKIOLDBREEN,Werenskioldbreen,305,77.067001,15.367,07_svalbard_jan_mayen
+US,ANDREWS,Andrews Glacier,1341,40.287701,-105.684303,02_western_canada_usa
+US,ARAPAHO,Arapaho Glacier,1354,40.023899,-105.648499,02_western_canada_usa
+US,ARIKAREE,Arikaree Glacier,1356,40.0492,-105.64169,02_western_canada_usa
+US,BLUE GLACIER,Blue Glacier,210,47.819,-123.684998,02_western_canada_usa
+US,COLUMBIA (2057),Columbia Glacier,76,47.963699,-121.348503,02_western_canada_usa
+US,COLUMBIA (627),Columbia Glacier,156,61.299999,-146.879974,01_alaska
+US,DANIELS,Daniels Glacier,83,47.56637,-121.17219,02_western_canada_usa
+US,DINWOODY,Dinwoody Glacier,3949,43.173285,-109.638483,02_western_canada_usa
+US,EAST FORK,East Fork Glacier,182,63.443325,-146.615814,01_alaska
+US,EASTON,Easton Glacier,1367,48.758999,-121.825302,02_western_canada_usa
+US,EEL,Eel Glacier,188,47.72705,-123.33893,02_western_canada_usa
+US,EKLUTNA,Eklutna Glacier | Idlu Bena Łi’a,85,61.244999,-148.988007,01_alaska
+US,EKLUTNA EAST BRANCH,Idlu Bena Łi’a (east) | Eklutna Glacier (east),6829,61.224998,-148.970001,01_alaska
+US,EKLUTNA WEST BRANCH,Idlu Bena Łi’a (west) | Eklutna Glacier (west),6828,61.224998,-149.009995,01_alaska
+US,ELDORADO,Eldorado Glacier,3939,48.52514,-121.13453,02_western_canada_usa
+US,ELIOT,Eliot Glacier,3919,45.380001,-121.68,02_western_canada_usa
+US,EMMONS,Emmons Glacier,203,46.849998,-121.720001,02_western_canada_usa
+US,FAIR,Fair Glacier,1342,40.0588,-105.656601,02_western_canada_usa
+US,FOSS,Foss Glacier,84,47.57195,-121.2097,02_western_canada_usa
+US,GILMAN,Gilman Glacier,138,58.82,-137.070007,01_alaska
+US,GRAND UNION,Grand Union Glacier,3976,65.019997,-165.339996,01_alaska
+US,GRASSHOPPER,Grasshopper Glacier,3921,43.23633,-109.66527,02_western_canada_usa
+US,GULKANA,Gulkana Glacier,90,63.2894,-145.4738,01_alaska
+US,HENDERSON,Henderson Glacier | Niwot Glacier,1355,40.030451,-105.645023,02_western_canada_usa
+US,ICE WORM,Ice Worm Glacier,82,47.549999,-121.169998,02_western_canada_usa
+US,ISABELLE,Isabelle Glacier,1358,40.062901,-105.6455,02_western_canada_usa
+US,LEMON CREEK,Lemon Creek Glacier,3334,58.364,-134.34584,01_alaska
+US,LEWIS (WA),Lewis Glacier,3940,48.5118,-120.79709,02_western_canada_usa
+US,LOWER CURTIS,Lower Curtis Glacier,77,48.825901,-121.622002,02_western_canada_usa
+US,LYMAN,Lyman Glacier,3340,48.1717,-120.894997,02_western_canada_usa
+US,LYNCH,Lynch Glacier,81,47.57,-121.18,02_western_canada_usa
+US,MACLAREN,Maclaren Glacier,181,63.349998,-146.529999,01_alaska
+US,MACLURE,Maclure Glacier,1353,37.74668,-119.28274,02_western_canada_usa
+US,MCCALL,McCall Glacier,1388,69.302101,-143.847595,01_alaska
+US,MENDENHALL,Mendenhall Glacier,122,58.513702,-134.548386,01_alaska
+US,NAVAJO,Navajo Glacier,1357,40.054798,-105.647003,02_western_canada_usa
+US,NISQUALLY,Nisqually Glacier,201,46.82,-121.739998,02_western_canada_usa
+US,NOISY CREEK,Noisy Creek Glacier,1666,48.6735,-121.527,02_western_canada_usa
+US,NORTH KLAWATTI,North Klawatti Glacier,1664,48.572899,-121.093002,02_western_canada_usa
+US,RAINBOW,Rainbow Glacier,79,48.79868,-121.77805,02_western_canada_usa
+US,SANDALEE,Sandalee Glacier,1667,48.41,-120.790001,02_western_canada_usa
+US,SHERMAN,Sherman Glacier,107,60.558468,-145.121811,01_alaska
+US,SHOLES,Sholes Glacier,3295,48.8139,-121.770103,02_western_canada_usa
+US,SILVER,Silver Glacier,1665,48.97609,-121.2419,02_western_canada_usa
+US,SOUTH CASCADE,South Cascade Glacier,205,48.3475,-121.0479,02_western_canada_usa
+US,SPERRY,Sperry Glacier,218,48.619801,-113.7575,02_western_canada_usa
+US,SPIDER,Spider Glacier,3941,48.16518,-120.88091,02_western_canada_usa
+US,ST VRAIN NO 1,Saint Vrain Glacier (1),1335,40.148933,-105.642256,02_western_canada_usa
+US,ST VRAIN NO 2,Saint Vrain Glacier (2),1336,40.15267,-105.651522,02_western_canada_usa
+US,ST VRAIN NO 3,Saint Vrain Glacier (3),1337,40.155107,-105.653208,02_western_canada_usa
+US,ST VRAIN NO 4,Saint Vrain Glacier (4),1338,40.156273,-105.656736,02_western_canada_usa
+US,ST VRAIN NO 5,Saint Vrain Glacier (5),1339,40.159013,-105.66489,02_western_canada_usa
+US,ST VRAIN NO 6,Saint Vrain Glacier (6),1340,40.164297,-105.667924,02_western_canada_usa
+US,SUSITNA,Susitna Glacier,183,63.52,-146.949997,01_alaska
+US,TAKU,T'aaḵú Ḵwáan Sít'i | Taku Glacier,124,58.651001,-134.278,01_alaska
+US,VARIEGATED,Variegated Glacier,150,60,-139.300003,01_alaska
+US,VESPER,Vesper Glacier,3924,48.01792,-121.52079,02_western_canada_usa
+US,WATSON,Watson Glacier,89,48.65777,-121.57539,02_western_canada_usa
+US,WEST FORK,West Fork Glacier,184,63.52,-147.380005,01_alaska
+US,WEST GULKANA,West Gulkana Glacier,78,63.283,-145.513,01_alaska
+US,WOLVERINE,Wolverine Glacier,94,60.4298,-148.9049,01_alaska
+US,YAWNING,Yawning Glacier,75,48.447399,-121.030998,02_western_canada_usa
